@@ -30,10 +30,12 @@ Certain sections of the web application are tested in this project with possibil
 The tools used in this project were new and it was necessary to understand first hand features and use. Several online resources were referred and LinkedIn Learning tutorials with minor projects were the most helpful and able to move forward to implement them on Cavok App. There are still room for improvement and tests can be further extended by trying Continuous Integration as well as other handy Robot Framework libraries like API and Database libraries.
 
 ## PROJECT RESULTS
-	Intended results were achieved in this project by successfully applying Robot Framework on a web application. Implementation of keyword driven automated tests of a section of the web application was the goal of this project and it was done using page object pattern with various element locator techniques. This project also provides a platform to work more on the automated tests and continuous integration and delivery of the web application
+Intended results were achieved in this project by successfully applying Robot Framework on a web application.
+Implementation of keyword driven automated tests of a section of the web application was the goal of this project and it
+was done using page object pattern with various element locator techniques. This project also provides a platform to work more on the automated tests and continuous integration and delivery of the web application.
 
-## PERSONAL LESSONS LEARNED
-	This project was very productive in terms of professional growth by getting first hand experience of actually working on automated testing of application. After practical training as a manual software test engineer, it was important to have continuation and it was certainly upgrade by gaining skills and experience on automated tools to test an application. However, learning was not just limited to technical area, as documentation and understanding the structures of software testing are equally important to succeed in this role in future and was achieved in this project. Communication with tutor and stake holder during the project initiation, planning, implementation and review phases was also key in successfully completing this project which would help while working in a professional environment in future.
+## PERSONAL LESSONS LEARNED 
+This project was very productive in terms of professional growth by getting first hand experience of actually working on automated testing of application. After practical training as a manual software test engineer, it was important to have continuation and it was certainly upgrade by gaining skills and experience on automated tools to test an application. However, learning was not just limited to technical area, as documentation and understanding the structures of software testing are equally important to succeed in this role in future and was achieved in this project. Communication with tutor and stake holder during the project initiation, planning, implementation and review phases was also key in successfully completing this project which would help while working in a professional environment in future.
 
 
 
